@@ -10,7 +10,9 @@
 * severity: INTEGER
 * business_component: STRING
 * org_unit: STRING
-
+* status : INTEGER
+* status_update_time : DATE TIME
+* comment : STRING
 
 **User Table**
 
