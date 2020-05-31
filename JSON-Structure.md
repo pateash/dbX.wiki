@@ -10,6 +10,7 @@ Exception data will be in JSON format
 * org_unit: string
 
 Example:
+```
 {
   "source": "App1",
   "category": "Runtime",
@@ -18,3 +19,4 @@ Example:
   "business_component": "HR",
   "org_unit": "Unit 1"
 }
+```
