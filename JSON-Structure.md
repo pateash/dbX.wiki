@@ -8,7 +8,7 @@ Exception data will be in JSON format
 * severity: integer/string
 * business_component: string 
 * org_unit: string - validation against static DB
-* technical description: 
+* technical description: string
 
 Example:
 ```
