@@ -4,7 +4,7 @@
 2. ReactJS
 3. Material UI
 4. Axios
-5. Postgress
+5. PostgreSQL
 6. Swagger
 
 API - Aditi, Dev, Apurv
