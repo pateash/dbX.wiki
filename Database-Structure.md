@@ -7,10 +7,10 @@
 * category: STRING
 * description: INTEGER
 * timestamp: DATE TIME
-* severity: INTEGER
+* severity: STRING 
 * business_component: STRING
 * org_unit: STRING
-* status : INTEGER
+* status : STRING
 * status_update_time : DATE TIME
 * comment : STRING
 
