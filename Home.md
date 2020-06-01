@@ -5,7 +5,6 @@
 3. Material UI
 4. Axios
 5. PostgreSQL
-6. Swagger
 
 API - Aditi, Dev, Apurv
 1. POST Exception - JSON Format of Exception, Validate Exception, Add UserID
