@@ -8,7 +8,7 @@ Exception data will be in JSON format
 * severity: integer/string
 * business_component: string 
 * org_unit: string - validation against static DB
-* technical description: string
+* technical_description: string
 
 Example:
 ```
@@ -18,6 +18,7 @@ Example:
   "description": "Sample Desc",
   "severity": 0,
   "business_component": "HR",
-  "org_unit": "Unit 1"
+  "org_unit": "Unit 1",
+  "technical_description": "Description"
 }
 ```
