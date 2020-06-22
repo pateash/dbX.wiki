@@ -1,6 +1,5 @@
 # EXCEPTIONS MANAGEMENT
 
-![screenshot] (images/layer_diagram.jpg)
 ## 1. Application Overview
 
 A microservice-based application that stores exceptions generated from various applications belonging to different organizational units. It allows to manage exceptions by providing a web interface to view, update, resolve and compare exceptions. It provides a flexible interface to filter exceptions based on desired criteria. The application also presents a statistical analysis of the generated exceptions specific to an organization unit. The application provides an API that can be used for connecting to any 3rd-Party application.
